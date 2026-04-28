@@ -1,0 +1,5 @@
+venv/
+.env
+study_db/
+__pycache__/
+*.json
